@@ -3,6 +3,14 @@
     {
       "area": "python",
       "durationSec": 0,
+      "latestVersion": 1,
+      "slug": "python/desafio-tecnico-scraping-de-catalogo-e-commerce",
+      "status": "in_progress",
+      "updatedAt": "2026-12-20T07:24:07.467718800+00:00"
+    },
+    {
+      "area": "python",
+      "durationSec": 0,
       "latestVersion": 8,
       "slug": "python/home/notas",
       "status": "in_progress",
@@ -19,16 +27,16 @@
   ],
   "currentStreakDays": 1,
   "heatmap": {
-    "2026-12-20": 9
+    "2026-12-20": 10
   },
   "longestStreakDays": 1,
   "solvedChallenges": 0,
-  "totalChallenges": 2,
+  "totalChallenges": 3,
   "totalDurationSec": 0,
-  "totalVersions": 9,
+  "totalVersions": 10,
   "totalsByArea": {
-    "python": 1,
+    "python": 2,
     "sql": 1
   },
-  "updatedAt": "2026-12-20T07:22:07.706933300+00:00"
+  "updatedAt": "2026-12-20T07:24:09.321840100+00:00"
 }
