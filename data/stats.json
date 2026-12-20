@@ -1,6 +1,22 @@
 {
   "challenges": [
     {
+      "area": "cpp",
+      "durationSec": 0,
+      "latestVersion": 1,
+      "slug": "cpp/primer-desafio-en-c",
+      "status": "in_progress",
+      "updatedAt": "2026-12-20 07:26:45"
+    },
+    {
+      "area": "cpp",
+      "durationSec": 0,
+      "latestVersion": 1,
+      "slug": "cpp/primer-desafio-en-c-2",
+      "status": "in_progress",
+      "updatedAt": "2026-12-20T07:27:27.150891900+00:00"
+    },
+    {
       "area": "python",
       "durationSec": 0,
       "latestVersion": 1,
@@ -27,16 +43,17 @@
   ],
   "currentStreakDays": 1,
   "heatmap": {
-    "2026-12-20": 10
+    "2026-12-20": 12
   },
   "longestStreakDays": 1,
   "solvedChallenges": 0,
-  "totalChallenges": 3,
+  "totalChallenges": 5,
   "totalDurationSec": 0,
-  "totalVersions": 10,
+  "totalVersions": 12,
   "totalsByArea": {
+    "cpp": 2,
     "python": 2,
     "sql": 1
   },
-  "updatedAt": "2026-12-20T07:24:09.321840100+00:00"
+  "updatedAt": "2026-12-20T07:27:29.139102200+00:00"
 }
