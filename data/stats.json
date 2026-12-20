@@ -1,0 +1,25 @@
+{
+  "challenges": [
+    {
+      "area": "python",
+      "durationSec": 0,
+      "latestVersion": 8,
+      "slug": "python/home/notas",
+      "status": "in_progress",
+      "updatedAt": "2026-12-20T01:45:58.749745+00:00"
+    }
+  ],
+  "currentStreakDays": 1,
+  "heatmap": {
+    "2026-12-20": 8
+  },
+  "longestStreakDays": 1,
+  "solvedChallenges": 0,
+  "totalChallenges": 1,
+  "totalDurationSec": 0,
+  "totalVersions": 8,
+  "totalsByArea": {
+    "python": 1
+  },
+  "updatedAt": "2026-12-20T01:46:01.094460900+00:00"
+}
